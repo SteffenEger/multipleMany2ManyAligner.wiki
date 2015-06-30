@@ -12,7 +12,7 @@ There are two aligners:
 
 # REQUIREMENTS
 
-  A bi-aligner, that is, an aligner that aligns pairs of strings/sequences.
+  A bi-aligner, that is, an aligner that aligns pairs of strings/sequences. (In actuality, you only need bi-aligned training data)
 
   Good bi-aligners can be found from e.g.:
 
