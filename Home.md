@@ -17,7 +17,9 @@ There are two aligners:
   Good bi-aligners can be found from e.g.:
 
   https://code.google.com/p/m2m-aligner/, M2M aligner
+
   http://de.osdn.jp/projects/mpaligner/, Mpaligner
+
   https://code.google.com/p/phonetisaurus/, Phonetisaurus aligner
 
 # DATA FORMAT
