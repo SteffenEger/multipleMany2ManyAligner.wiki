@@ -35,9 +35,13 @@ There are two aligners:
 
     More precisely: if you want to align X Y_1 Y_2 ... Y_N
     then the N files must be as follows: 
+
     File 1: Sequences of type X and Y_1 are bi-aligned
+
     File 2: Sequences of type X and Y_2 are bi-aligned
+
     ...
+
     File N: Sequences of type X and Y_N are bi.aligned
 
     Have a look at e.g. sampleData/wiki_ga.bialigned 
