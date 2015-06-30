@@ -4,9 +4,10 @@ This program aligns multiple sequences in a monotone many-to-many manner.
 Programs have been tested on Ubuntu 12.04. They require Python 2.7x.
 
 There are two aligners:
-  (1) multipleAlign_aligner.py: Slow (allows to align 4 or fewer strings in reasonable time) but more accurate
 
-  (2) multipleAlign_segmenter.py: Faster but less accurate
+  (1) *multipleAlign_aligner.py*: Slow (allows to align 4 or fewer strings in reasonable time) but more accurate
+
+  (2) *multipleAlign_segmenter.py*: Faster but less accurate
 
 
 # REQUIREMENTS
